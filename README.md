@@ -1,6 +1,6 @@
-# Hello, I'm Rommel Sharma 👋
+# Hi and Welcome! 👋
 
-I bridge the gap between complex AI engineering and executive business strategy. By day, I lead GTM and digital transformation for cutting-edge marketing solutions; by night, I architect and build applied machine learning systems to solve real-world challenges.
+I bridge the gap between complex AI engineering and executive business strategy. By day, I lead business development and digital transformation for cutting-edge AI powered marketing solutions; by night, I architect and build applied machine learning systems to solve real-world challenges.
 
 ### 🌐 My Work
 I believe in "building to learn." This repository hosts the documentation and architectural designs for my current projects. You can explore the live, curated versions of my work here:
