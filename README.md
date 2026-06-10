@@ -34,4 +34,4 @@ I am always open to professional discussions regarding **AI Strategy, MLOps arch
 *“Advancing applied intelligence to solve complex real-world problems.”*
 
 ---
-![Rommel's GitHub stats](https://github-readme-stats.vercel.app/api?username=rommelsharma&show_icons=true&theme=radical)
+<!-- ![Rommel's GitHub stats](https://github-readme-stats.vercel.app/api?username=rommelsharma&show_icons=true&theme=radical) -->
