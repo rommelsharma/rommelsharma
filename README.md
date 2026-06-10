@@ -28,8 +28,7 @@ I am an active contributor to the ML community. I believe the best way to stay c
 ### 🤝 Let's Connect
 I am always open to professional discussions regarding **AI Strategy, MLOps architecture, or Applied Machine Learning**. 
 
-* **[LinkedIn](https://www.linkedin.com/in/rommelsharma)** — Let's connect for executive or technical discussions.
-* **[Email](mailto:sharmarommel@gmail.com)** — For inquiries or collaboration opportunities.
+* **[LinkedIn](https://www.linkedin.com/in/rommelsharma)** — Let's connect for professional discussions.
 
 *“Advancing applied intelligence to solve complex real-world problems.”*
 
