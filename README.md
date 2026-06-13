@@ -1,6 +1,6 @@
 # Hi and Welcome! 👋
 
-I bridge the gap between complex AI engineering and executive business strategy. By day, I lead business development and digital transformation for cutting-edge AI powered Customer Experience Orchestration solutions; by night, I architect and build applied machine learning systems to solve real-world challenges.
+Bridging the gap between commercial digital growth and impactful open-source AI. I build deep-learning systems to solve real-world problems—from bio-acoustics and computer vision for wildlife conservation to privacy-preserving voice synthesis. 🌱 Belief: AI is an accelerator towards meaningful growth for all on our planet. It should be responsible, open, and used as a catalyst for global good.
 
 ### 🌐 My Work
 I believe in "building to learn." This repository hosts the documentation and architectural designs for my current projects. You can explore the live, curated versions of my work here:
