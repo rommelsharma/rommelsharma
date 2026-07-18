@@ -10,6 +10,7 @@ I spend my days helping enterprises turn frontier AI into real business outcomes
 I believe in *building to learn*. This profile and my portfolio host the documentation and architecture behind my applied AI/ML projects. Explore the live, curated versions here:
 
 👉 **[GitHub Projects Summary](https://rommelsharma.github.io/)**
+
 👉 **[Medium.com](https://medium.com/@rommelsharma)**
 
 ## 🛠 Technical Focus
