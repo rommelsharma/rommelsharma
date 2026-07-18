@@ -19,8 +19,12 @@ I believe in *building to learn*. This profile and my portfolio host the documen
 - **Philosophy:** Solutions that aren't just high-performing, but auditable, bias-aware, and ethically grounded.
 
 ## 🚀 Selected Projects
-- **DecisionLens** — evidence-grounded decision-intelligence advisor; hybrid RAG (dense + keyword, rank fusion + rerank) on Claude via AWS Bedrock, with named-source provenance and dual-inference evidence scoring.
+**Wildlife Identification and Conservation**
+- **BioAcoustics** — Research-to-product pipeline for identifying Pantanal (Brazil, Bolivia, and Paraguay) biodiversity: Offline acoustic identification for 234 Pantanal species—birds, amphibians, mammals, reptiles, and insects—from short field recordings.
 - **Jaguar Re-ID** — computer vision for wildlife conservation; metric-learning re-identification on small, imbalanced camera-trap datasets.
+
+**RAG based, bias-aware systems. Audio Synthesis. Financial Analysis for Educational Purpose**
+- **DecisionLens** — evidence-grounded decision-intelligence advisor; hybrid RAG (dense + keyword, rank fusion + rerank) on Claude via AWS Bedrock, with named-source provenance and dual-inference evidence scoring.
 - **SonarAI** — fully local, broadcast-quality text-to-speech and zero-shot voice cloning; privacy-by-design.
 - **Value Stocks Screener** — explainable, rules-based quantitative equity screening (no black box).
 
