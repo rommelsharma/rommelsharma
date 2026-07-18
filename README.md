@@ -1,36 +1,37 @@
 # Hi and Welcome! 👋
 
-Bridging the gap between commercial digital growth and impactful open-source AI. I build deep-learning systems to solve real-world problems—from bio-acoustics and computer vision for wildlife conservation to privacy-preserving voice synthesis. 🌱 Belief: AI is an accelerator towards meaningful growth for all on our planet. It should be responsible, open, and used as a catalyst for global good.
+**Enterprise AI go-to-market leader who stays hands-on with the technology.**
 
-### 🌐 My Work
-I believe in "building to learn." This repository hosts the documentation and architectural designs for my current projects. You can explore the live, curated versions of my work here:
+I spend my days helping enterprises turn frontier AI into real business outcomes — and my nights and weekends building the kind of AI systems I talk about. Across 25+ years spanning product engineering, delivery leadership, and enterprise go-to-market (most recently building Adobe's APAC Experience Platform practice from the ground up), I've stayed hands-on because it makes every commercial conversation sharper.
 
-👉 **[https://rommelsharma.github.io/](https://rommelsharma.github.io/)**
+> **Belief:** AI should be responsible, open, and used as a catalyst for good — auditable, bias-aware, and grounded in evidence.
+
+## 🌐 My Work
+I believe in *building to learn*. This profile and my portfolio host the documentation and architecture behind my applied AI/ML projects. Explore the live, curated versions here:
+
+👉 **[GitHub Projects Summary](https://rommelsharma.github.io/)**
+👉 **[Medium.com](https://medium.com/@rommelsharma)**
+
+## 🛠 Technical Focus
+- **Applied AI/ML:** Retrieval-Augmented Generation (evidence-grounded, hybrid retrieval + rerank), Computer Vision (fine-grained re-identification), Generative Audio (voice synthesis), Decision Intelligence.
+- **Engineering & MLOps:** Python · PyTorch · FastAPI · Docker · AWS Bedrock · Google Cloud (Vertex AI).
+- **Philosophy:** Solutions that aren't just high-performing, but auditable, bias-aware, and ethically grounded.
+
+## 🚀 Selected Projects
+- **DecisionLens** — evidence-grounded decision-intelligence advisor; hybrid RAG (dense + keyword, rank fusion + rerank) on Claude via AWS Bedrock, with named-source provenance and dual-inference evidence scoring.
+- **Jaguar Re-ID** — computer vision for wildlife conservation; metric-learning re-identification on small, imbalanced camera-trap datasets.
+- **SonarAI** — fully local, broadcast-quality text-to-speech and zero-shot voice cloning; privacy-by-design.
+- **Value Stocks Screener** — explainable, rules-based quantitative equity screening (no black box).
+
+## 📈 Continuous Learning
+Staying current by staying hands-on — Kaggle, Hugging Face, and formal certifications from **Google Cloud, NVIDIA, and Stanford**. Published applied research (ORCID: [0009-0005-6819-6219](https://orcid.org/0009-0005-6819-6219)).
+
+## 🤝 Let's Connect
+Always up for a conversation about **enterprise AI go-to-market, applied AI/ML, or responsible AI** — whether that's building the market for frontier AI in ANZ/APAC or comparing notes on adoption.
+
+- 💼 LinkedIn: https://linkedin.com/in/rommelsharma
+- 🌐 Portfolio: https://rommelsharma.github.io/
+- ✉ rommelsharma@gmail.com
 
 ---
-
-### 🛠 My Technical Focus
-My work is driven by the desire to translate research into tangible, governable impact:
-* **Applied AI/ML:** Metric Learning (Re-Identification), Computer Vision (Conservation AI), and Decision Intelligence (Bias-Aware RAG).
-* **Engineering & MLOps:** PyTorch, Python, FastAPI, Docker, and Google Cloud Platform.
-* **Philosophy:** Architecting solutions that are not just high-performing, but auditable, bias-aware, and ethically grounded.
-
----
-
-### 📈 Community & Continuous Learning
-I am an active contributor to the ML community. I believe the best way to stay current is to remain hands-on.
-* **Kaggle:** Competing in fine-grained retrieval and computer vision challenges.
-* **HuggingFace & GitHub:** Experimenting with state-of-the-art architectures and open-source deployment patterns.
-* **Certifications:** I maintain an active commitment to formal learning (NVIDIA, Google Cloud, Stanford) to ensure my engineering foundations remain rigorous.
-
----
-
-### 🤝 Let's Connect
-I am always open to professional discussions regarding **AI Strategy, MLOps architecture, or Applied Machine Learning**. 
-
-* **[LinkedIn](https://www.linkedin.com/in/rommelsharma)** — Let's connect for professional discussions.
-
-*“Advancing applied intelligence to solve complex real-world problems.”*
-
----
-<!-- ![Rommel's GitHub stats](https://github-readme-stats.vercel.app/api?username=rommelsharma&show_icons=true&theme=radical) -->
+*"Selling frontier AI to the C-suite — because I actually build with it."*
